@@ -1,0 +1,6 @@
+{
+  "name": "Farmgreens",
+  "description": "Página oficial de contatos e links da Farmgreens - Produtos frescos, saudáveis e sustentáveis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
